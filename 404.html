@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found — Moody Knits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Mono:wght@400;500&family=Mrs+Saint+Delafield&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<style>
+:root{--serif:"Cormorant Garamond",Georgia,serif;--mono:"DM Mono",ui-monospace,monospace;--navh:96px;
+--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .92 0 0 0 0 .86 0 0 0 .3 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(120% 95% at 32% 42%,#160A08 0%,#110706 45%,#0D0504 80%,#090303 100%)}
+html,body{margin:0;height:100%;background:#0F0605}
+.top{position:fixed;left:32px;top:18px;z-index:2;color:#F2EADC;line-height:0}
+.top svg{height:64px;width:auto}
+/* 404 */
+.lost{position:fixed;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;text-align:center;color:#F2EADC;background:var(--paper);background-blend-mode:soft-light,normal}
+body.lost-open .lost{opacity:1;visibility:visible;transition:opacity .4s}
+.lost-in{padding:calc(var(--navh,96px) + 10px) 24px 40px;max-width:640px}
+.lost-rail{width:min(360px,80vw);height:auto;display:block;margin:0 auto 18px;overflow:visible}
+.lost-hanger{transform-origin:180px 29px;animation:lostSwing 3.2s ease-in-out infinite}
+@keyframes lostSwing{0%,100%{transform:rotate(7deg)}50%{transform:rotate(-7deg)}}
+.lost-code{font-family:var(--mono);font-size:11px;letter-spacing:.4em;color:#9C8E78;margin:0 0 14px}
+.lost h2{font-family:var(--serif);font-weight:500;font-size:clamp(44px,7vw,84px);line-height:1;margin:0}
+.lost-sub{font-family:var(--serif);font-style:italic;font-size:clamp(18px,2vw,23px);color:#D9C1A3;margin:14px 0 32px}
+.lost-cta{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap}
+.lost-btn{background:#F2EADC;color:#14100E;text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:15px 26px;border-radius:999px}
+.lost-link{color:#F2EADC;text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #F2EADC;padding-bottom:3px}
+@media (prefers-reduced-motion:reduce){.lost-hanger{animation:none}}
+body.lost-open .nav{background:none!important}
+
+</style>
+</head>
+<body>
+<a class="top" href="/" aria-label="Moody Knits home"><svg viewBox="0 0 900 840" aria-hidden="true"><g transform="translate(0.000000,840.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M5214 7515 c-120 -21 -178 -43 -256 -94 -302 -197 -380 -539 -188 -824 59 -86 197 -222 451 -442 257 -223 427 -404 484 -515 10 -19 33 -60 51 -90 19 -30 56 -120 84 -200 86 -251 91 -423 16 -549 -19 -31 -44 -75 -57 -97 -13 -23 -53 -77 -89 -119 -168 -202 -226 -311 -295 -553 -13 -48 -38 -127 -55 -177 -17 -49 -39 -125 -50 -168 -11 -42 -35 -112 -53 -155 -19 -42 -42 -106 -51 -142 -10 -36 -33 -99 -51 -140 -18 -41 -47 -115 -63 -165 -17 -49 -44 -129 -61 -177 -91 -251 7 -472 209 -473 100 0 197 51 395 210 309 246 368 276 653 325 234 40 335 83 443 190 90 90 149 237 134 338 -11 71 -84 257 -119 305 -66 87 -146 210 -230 353 -16 27 -50 83 -76 124 -241 383 -350 693 -391 1115 -20 210 23 513 100 708 43 107 101 400 101 506 0 182 -53 403 -122 509 -199 306 -558 462 -914 397z m722 -3467 c72 -48 133 -172 141 -284 8 -121 -59 -310 -145 -405 -81 -91 -172 -116 -258 -71 -137 70 -133 340 8 622 84 167 154 205 254 138z"/> <path d="M2743 7076 c-313 -72 -704 -407 -829 -713 -9 -21 -31 -72 -50 -114 -54 -122 -86 -294 -86 -469 0 -226 38 -502 83 -608 11 -26 33 -90 49 -142 29 -99 91 -245 153 -365 143 -274 163 -411 71 -472 -108 -70 -240 54 -395 372 -49 99 -108 209 -131 245 -56 84 -149 156 -214 166 -216 32 -378 -194 -452 -631 -19 -111 -20 -511 -3 -630 33 -217 85 -487 108 -550 14 -38 37 -106 53 -150 159 -454 446 -735 755 -738 300 -4 422 213 360 638 -30 206 -89 357 -207 530 -30 44 -86 125 -123 180 -134 196 -175 324 -125 394 44 63 98 54 177 -30 144 -152 280 -211 341 -146 97 103 80 427 -39 744 -83 219 -97 422 -39 545 55 118 224 118 302 1 74 -112 73 -108 71 -333 0 -113 -6 -268 -12 -345 -6 -77 -11 -237 -11 -355 0 -118 -5 -280 -10 -360 -5 -80 -16 -271 -25 -425 -16 -298 -27 -428 -50 -620 -54 -436 31 -932 203 -1185 154 -226 372 -379 575 -402 220 -26 405 29 557 166 197 177 262 424 190 725 -57 238 -294 523 -674 811 -398 301 -596 758 -596 1375 0 214 45 617 86 780 32 124 126 329 252 545 98 169 117 203 169 310 311 629 258 1100 -140 1247 -59 21 -264 27 -344 9z"/> <path d="M3882 5899 c-250 -42 -630 -423 -798 -799 -147 -331 -214 -725 -185 -1097 16 -212 32 -285 92 -433 98 -237 199 -385 332 -484 87 -65 125 -78 223 -78 89 1 148 25 192 78 40 49 51 90 62 244 14 189 29 314 46 389 8 35 23 120 34 188 11 69 33 159 49 201 16 42 41 113 54 157 41 128 155 333 330 592 167 247 239 421 241 578 2 322 -294 527 -672 464z m-296 -1439 c95 -92 97 -173 12 -508 -25 -99 -114 -202 -175 -202 -165 0 -238 247 -155 516 56 178 112 237 219 231 56 -3 67 -7 99 -37z"/> <path d="M6508 5879 c-20 -6 -68 -37 -107 -70 -212 -178 -220 -515 -25 -943 146 -319 251 -463 574 -786 293 -293 343 -361 375 -515 60 -290 -78 -529 -392 -680 -155 -74 -174 -80 -404 -114 -532 -79 -678 -145 -1080 -487 -166 -142 -278 -288 -327 -428 -33 -93 -41 -256 -18 -365 33 -155 167 -309 319 -368 70 -28 340 -25 433 4 228 72 433 210 665 449 205 212 322 366 499 654 122 199 519 992 580 1160 7 19 28 62 46 95 17 33 37 78 44 100 7 22 26 66 42 98 38 77 124 322 148 422 92 390 110 507 110 700 0 210 -10 270 -62 373 -72 142 -159 208 -287 219 -211 18 -359 -147 -388 -431 -7 -69 45 -284 97 -396 60 -130 78 -271 49 -385 -32 -127 -178 -140 -272 -23 -108 135 -174 262 -219 423 -27 97 -20 454 12 615 28 142 36 292 20 361 -32 140 -123 261 -229 306 -44 19 -156 25 -203 12z"/> <path d="M4700 4871 c-232 -76 -485 -407 -611 -796 -74 -231 -99 -412 -101 -746 -2 -262 18 -345 119 -507 97 -157 230 -230 377 -208 166 25 392 301 524 641 65 168 156 455 171 540 109 616 40 912 -249 1060 -38 20 -188 30 -230 16z m35 -942 c68 -64 80 -99 78 -219 -5 -441 -295 -687 -449 -382 -27 52 -29 65 -28 157 2 165 52 308 143 407 98 107 171 117 256 37z"/></g></svg></a>
+<section class="lost" aria-label="Page not found">
+    <div class="lost-in">
+      <svg class="lost-rail" viewBox="0 0 360 170" aria-hidden="true">
+        <defs><linearGradient id="lr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D8B2"/><stop offset=".3" stop-color="#B39B6E"/><stop offset=".65" stop-color="#6B5A3C"/><stop offset="1" stop-color="#2B2116"/></linearGradient></defs>
+        <rect x="10" y="20" width="340" height="9" rx="4.5" fill="url(#lr)"/>
+        <g class="lost-hanger"><path d="M180 29v10c0 6 9 6 9 12 0 7-9 8-9 8" fill="none" stroke="#B39B6E" stroke-width="2" stroke-linecap="round"/><path d="M180 59l-64 34c-6 3-4 9 2 9h124c6 0 8-6 2-9z" fill="none" stroke="#8A5A3A" stroke-width="5" stroke-linejoin="round"/></g>
+      </svg>
+      <p class="lost-code">ERROR 404</p>
+      <h2>Nothing hanging here.</h2>
+      <p class="lost-sub">This piece has wandered off — or the link is old.</p>
+      <div class="lost-cta"><a href="/" class="lost-btn">Back to the Rail</a><a href="/#/collection" class="lost-link">Browse the collection →</a></div>
+    </div>
+</section>
+</body>
+</html>
