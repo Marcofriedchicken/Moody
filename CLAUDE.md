@@ -23,6 +23,14 @@ Fonts: Cormorant Garamond (headings), DM Mono (labels), Inter (body), from Googl
 Logo: `sheets/logo.webp` (MOODY wordmark with yarn ball), `sheets/about/logo.webp` (round wool logo).
 Profile pictures: `brand/moody-pfp.png` (square) and `brand/moody-pfp-circle.png`.
 
+## How changes go live
+
+1. Make the change and update the claude.ai artifact (the preview): slug `a79124dc-9c79-448e-b5e7-66488f2baddd`, shared publicly, so pass `shared_live:"public"` and `artifact_title:"Moody Knits — The Rail"`.
+2. The owner looks at the artifact and says whether to merge.
+3. Only after a yes: commit to `main` in this repository and push. Vercel then updates the live site at https://moodyknitsbysofie.vercel.app (Hobby plan for now; own domain later).
+
+Never push site changes to `main` before the owner says yes.
+
 ## The site
 
 One static page, `index.html`, with plain HTML, CSS and JavaScript. It has no build step. Images are in `sheets/`.
@@ -67,7 +75,7 @@ No backend. After Place order, the customer sees a thank-you screen with an orde
 
 ## Planned next
 
-- Host from this repository on its own domain. Vercel's free Hobby plan is for non-commercial use, so use a paid Vercel plan, or Netlify or Cloudflare.
+- Add the shop's own domain in Vercel (Settings → Domains). The site is on Vercel's free Hobby plan, which is for non-commercial use; if Vercel ever pauses it, move it to Cloudflare Pages or Netlify (both free for shops).
 - An Airtable **Orders** table, in a Moody Knits base kept apart from Wayne's, written by a small server function so the key stays private. Airtable automations then email the shop a new-order alert and the customer a confirmation.
 - Optional: "View your last order" saved on the customer's device; a shipping-fee choice at checkout.
 
